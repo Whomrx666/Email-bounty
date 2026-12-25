@@ -1,4 +1,4 @@
-# Email-Bounty v4.0
+# Email-Bounty
 ![email-bounty preview](email-bounty.jpg)
 
 <p align="center">
